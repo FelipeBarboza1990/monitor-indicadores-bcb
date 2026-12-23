@@ -1,0 +1,20 @@
+# Ambiente virtual e cache do Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Variáveis de ambiente
+.env
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# O banco data/indicadores.db é versionado de propósito (a automação acumula o histórico).
+# Arquivos temporários do SQLite não:
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
