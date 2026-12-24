@@ -4,13 +4,13 @@ Gerado em 23/12/2026 a partir da API SGS do Banco Central do Brasil.
 
 ## Alerta do dólar
 
-> **ALERTA:** o dólar caiu 2,13% em 7 dias (limite: 2%).
+Sem alerta: o dólar variou -1,95% em 7 dias (limite: 2% para cima ou para baixo).
 
 ## Últimos valores
 
 | Indicador | Valor | Referência |
 |---|---:|---|
-| Dólar PTAX venda | R$ 5,6635 | 22/12/2026 |
+| Dólar PTAX venda | R$ 5,6568 | 23/12/2026 |
 | Meta Selic | 13,75% a.a. | 23/12/2026 |
 | IPCA do mês | 0,36% | nov/2026 |
 | IPCA acumulado em 12 meses | 4,82% | dez/2025 a nov/2026 |
@@ -20,7 +20,7 @@ Gerado em 23/12/2026 a partir da API SGS do Banco Central do Brasil.
 
 | Variação 7 dias | Variação 30 dias | Variação 12 meses |
 |---:|---:|---:|
-| -2,13% | -3,83% | 2,25% |
+| -1,95% | -5,26% | 1,66% |
 
 - Máxima em 12 meses: R$ 5,9708 em 23/11/2026.
 - Mínima em 12 meses: R$ 4,8973 em 11/05/2026.
