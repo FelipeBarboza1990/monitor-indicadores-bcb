@@ -4,13 +4,13 @@ Gerado em 29/12/2026 a partir da API SGS do Banco Central do Brasil.
 
 ## Alerta do dólar
 
-Sem alerta: o dólar variou -0,12% em 7 dias (limite: 2% para cima ou para baixo).
+Sem alerta: o dólar variou 0,29% em 7 dias (limite: 2% para cima ou para baixo).
 
 ## Últimos valores
 
 | Indicador | Valor | Referência |
 |---|---:|---|
-| Dólar PTAX venda | R$ 5,6691 | 28/12/2026 |
+| Dólar PTAX venda | R$ 5,6797 | 29/12/2026 |
 | Meta Selic | 13,75% a.a. | 29/12/2026 |
 | IPCA do mês | 0,36% | nov/2026 |
 | IPCA acumulado em 12 meses | 4,82% | dez/2025 a nov/2026 |
@@ -20,7 +20,7 @@ Sem alerta: o dólar variou -0,12% em 7 dias (limite: 2% para cima ou para baixo
 
 | Variação 7 dias | Variação 30 dias | Variação 12 meses |
 |---:|---:|---:|
-| -0,12% | 2,27% | 2,31% |
+| 0,29% | 2,47% | 1,90% |
 
 - Máxima em 12 meses: R$ 5,9708 em 23/11/2026.
 - Mínima em 12 meses: R$ 4,8973 em 11/05/2026.
