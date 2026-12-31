@@ -1,5 +1,7 @@
 # Monitor de Indicadores Econômicos (API do Banco Central)
 
+[![Testes](https://github.com/FelipeBarboza1990/monitor-indicadores-bcb/actions/workflows/tests.yml/badge.svg)](https://github.com/FelipeBarboza1990/monitor-indicadores-bcb/actions/workflows/tests.yml)
+
 > Coleta automática diária de dólar, Selic e IPCA pela API pública do Banco Central, com histórico em SQLite, relatório em Markdown, gráficos e alerta de variação do dólar.
 
 [![Coleta diária](https://github.com/FelipeBarboza1990/monitor-indicadores-bcb/actions/workflows/coleta_diaria.yml/badge.svg)](https://github.com/FelipeBarboza1990/monitor-indicadores-bcb/actions/workflows/coleta_diaria.yml)
