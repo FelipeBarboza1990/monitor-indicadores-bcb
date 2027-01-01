@@ -1,26 +1,26 @@
 # Relatório de indicadores econômicos
 
-Gerado em 30/12/2026 a partir da API SGS do Banco Central do Brasil.
+Gerado em 31/12/2026 a partir da API SGS do Banco Central do Brasil.
 
 ## Alerta do dólar
 
-Sem alerta: o dólar variou 0,35% em 7 dias (limite: 2% para cima ou para baixo).
+Sem alerta: o dólar variou -0,02% em 7 dias (limite: 2% para cima ou para baixo).
 
 ## Últimos valores
 
 | Indicador | Valor | Referência |
 |---|---:|---|
-| Dólar PTAX venda | R$ 5,6768 | 30/12/2026 |
-| Meta Selic | 13,75% a.a. | 30/12/2026 |
+| Dólar PTAX venda | R$ 5,6768 | 31/12/2026 |
+| Meta Selic | 13,75% a.a. | 31/12/2026 |
 | IPCA do mês | 0,36% | nov/2026 |
 | IPCA acumulado em 12 meses | 4,82% | dez/2025 a nov/2026 |
-| Juro real (Selic descontada do IPCA 12 meses) | 8,52% a.a. | 30/12/2026 |
+| Juro real (Selic descontada do IPCA 12 meses) | 8,52% a.a. | 31/12/2026 |
 
 ## Dólar
 
 | Variação 7 dias | Variação 30 dias | Variação 12 meses |
 |---:|---:|---:|
-| 0,35% | 2,28% | 3,17% |
+| -0,02% | 1,94% | 3,17% |
 
 - Máxima em 12 meses: R$ 5,9708 em 23/11/2026.
 - Mínima em 12 meses: R$ 4,8973 em 11/05/2026.
