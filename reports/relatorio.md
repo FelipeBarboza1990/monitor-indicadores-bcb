@@ -1,6 +1,6 @@
 # Relatório de indicadores econômicos
 
-Gerado em 31/12/2026 a partir da API SGS do Banco Central do Brasil.
+Gerado em 01/01/2027 a partir da API SGS do Banco Central do Brasil.
 
 ## Alerta do dólar
 
@@ -11,10 +11,10 @@ Sem alerta: o dólar variou -0,02% em 7 dias (limite: 2% para cima ou para baixo
 | Indicador | Valor | Referência |
 |---|---:|---|
 | Dólar PTAX venda | R$ 5,6768 | 31/12/2026 |
-| Meta Selic | 13,75% a.a. | 31/12/2026 |
+| Meta Selic | 13,75% a.a. | 01/01/2027 |
 | IPCA do mês | 0,36% | nov/2026 |
 | IPCA acumulado em 12 meses | 4,82% | dez/2025 a nov/2026 |
-| Juro real (Selic descontada do IPCA 12 meses) | 8,52% a.a. | 31/12/2026 |
+| Juro real (Selic descontada do IPCA 12 meses) | 8,52% a.a. | 01/01/2027 |
 
 ## Dólar
 
